@@ -1,0 +1,5 @@
+Student JSON serialization 1 0.00382176
+Instructor YAML serialization 1 0.00376279
+CSV escaping handles commas and quotes 1 0.00300824
+Validation throws on bad email 1 0.00580922
+---
